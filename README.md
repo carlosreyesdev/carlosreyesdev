@@ -25,6 +25,7 @@ Everything I build, write, and experiment with lives on my personal hub at **[ca
 | **[Personal Hub](https://github.com/carlosreyesdev/hub)** | Static personal hub built with Astro 7, Content Collections, a `⌘K` command deck, microblog, and RSS. | [Live](https://carlosreyes.me) · [Repo](https://github.com/carlosreyesdev/hub) |
 | **[@carlosreyesdev/ui](https://github.com/carlosreyesdev/ui)** | Framework-agnostic Lit 3 Web Components library with dark-first CSS design tokens and SSR/DSD support. | [Docs](https://ui.carlosreyes.me) · [Repo](https://github.com/carlosreyesdev/ui) |
 | **[ISLR Calculator](https://github.com/carlosreyesdev/islr-calculator)** | Terminal-based calculator for Venezuelan individual income tax (ISLR). | [Repo](https://github.com/carlosreyesdev/islr-calculator) |
+| **[La Esquina del Código](https://github.com/carlosreyesdev/esquinadelcodigo)** _(archived)_ | Spanish-language software engineering blog built with Next.js, TypeScript, and Storyblok following Onion Architecture (2023–2026). | [Archive](https://web.archive.org/web/20260722045902/https://www.esquinadelcodigo.com/) · [Repo](https://github.com/carlosreyesdev/esquinadelcodigo) |
 
 Browse the full archive at **[carlosreyes.me/projects](https://carlosreyes.me/projects/)**.
 
