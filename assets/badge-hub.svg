@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="20" role="img" aria-label="HUB: carlosreyes.me">
+  <title>HUB: carlosreyes.me</title>
+  <g shape-rendering="crispEdges">
+    <rect width="36" height="20" fill="#0A0A0A" />
+    <rect x="36" width="100" height="20" fill="#33DFBD" />
+  </g>
+  <g text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="110">
+    <text x="180" y="140" fill="#FFFFFF" transform="scale(.1)">HUB</text>
+    <text x="860" y="140" fill="#0A0A0A" transform="scale(.1)">carlosreyes.me</text>
+  </g>
+</svg>

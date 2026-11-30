@@ -7,11 +7,11 @@
 </a>
 
 <p align="center">
-  <a href="https://carlosreyes.me"><img src="https://img.shields.io/badge/HUB-carlosreyes.me-33DFBD?style=flat-square&labelColor=0A0A0A" alt="Personal Hub" /></a>
+  <a href="https://carlosreyes.me"><img src="./assets/badge-hub.svg" alt="Personal Hub" /></a>
   <a href="https://carlosreyes.me/projects/"><img src="https://img.shields.io/badge/PROJECTS-Archive-0A0A0A?style=flat-square&labelColor=1B1B1B" alt="Projects" /></a>
   <a href="https://carlosreyes.me/microblog/"><img src="https://img.shields.io/badge/MICROBLOG-Field%20Notes-0A0A0A?style=flat-square&labelColor=1B1B1B" alt="Microblog" /></a>
   <a href="https://carlosreyes.me/things/"><img src="https://img.shields.io/badge/THINGS-Now%20%26%20Uses-0A0A0A?style=flat-square&labelColor=1B1B1B" alt="Things" /></a>
-  <a href="https://carlosreyes.me/rss.xml"><img src="https://img.shields.io/badge/RSS-Feed-7F65EF?style=flat-square&labelColor=0A0A0A&logo=rss&logoColor=FFFFFF" alt="RSS Feed" /></a>
+  <a href="https://carlosreyes.me/rss.xml"><img src="./assets/badge-rss.svg" alt="RSS Feed" /></a>
 </p>
 
 Hi, I'm **Carlos Reyes** — a Full Stack Software Engineer from Venezuela building web software, design systems, and developer tools end to end.
