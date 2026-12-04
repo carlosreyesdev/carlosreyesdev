@@ -26,6 +26,7 @@ Everything I build, write, and experiment with lives on my personal hub at **[ca
 | **[@carlosreyesdev/ui](https://github.com/carlosreyesdev/ui)** | Framework-agnostic Lit 3 Web Components library with dark-first CSS design tokens and SSR/DSD support. | [Docs](https://ui.carlosreyes.me) · [Repo](https://github.com/carlosreyesdev/ui) |
 | **[Venezuela ISLR Calculator](https://github.com/carlosreyesdev/islr)** | Local-first, open-source web calculator and TypeScript engine for Venezuelan individual annual ISLR (Tarifa N° 1). | [Live](https://islr.carlosreyes.me) · [Repo](https://github.com/carlosreyesdev/islr) |
 | **[x-outlier](https://github.com/carlosreyesdev/x-outlier)** | Local-first, X API v2 compliant CLI and Agent Skill for detecting statistical viral outliers and distilling writing playbooks. | [Repo](https://github.com/carlosreyesdev/x-outlier) |
+| **[bannergen](https://github.com/carlosreyesdev/bannergen)** | Safe-zone-aware SVG social profile cover banner generator CLI written in Rust, with avatar-occlusion checks and visual QA. | [Repo](https://github.com/carlosreyesdev/bannergen) |
 
 Browse the full archive at **[carlosreyes.me/projects](https://carlosreyes.me/projects/)**.
 
